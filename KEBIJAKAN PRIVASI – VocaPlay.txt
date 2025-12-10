@@ -1,0 +1,94 @@
+KEBIJAKAN PRIVASI – VocaPlay
+
+Selamat datang di VocaPlay. Kami menghargai privasi Anda dan berkomitmen untuk melindungi data pribadi pengguna. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, menyimpan dan melindungi informasi Anda ketika menggunakan aplikasi VocaPlay.
+
+Dengan menggunakan aplikasi VocaPlay, Anda dianggap telah membaca, memahami, dan menyetujui Kebijakan Privasi ini.
+
+1. Informasi yang Kami Kumpulkan
+
+VocaPlay dapat mengumpulkan jenis informasi berikut:
+
+a. Informasi yang diberikan pengguna
+
+Data progres belajar dan skor latihan
+
+b. Informasi otomatis
+
+Data perangkat (jenis perangkat, sistem operasi, bahasa perangkat)
+
+Data log (crash logs, error debugging)
+
+Identitas iklan (Advertising ID / IDFA)
+
+c. Data dari layanan pihak ketiga
+
+Jika pengguna memilih login menggunakan Google / Facebook / Email, kami hanya mengakses informasi dasar profil seperti:
+
+Nama tampilan
+
+Email
+
+Kami tidak mengumpulkan kata sandi.
+
+2. Penggunaan Informasi
+
+Kami menggunakan data untuk:
+
+Mengelola akun dan menyimpan progres belajar pengguna
+
+Memperbaiki kualitas dan performa aplikasi
+
+Menampilkan rekomendasi konten belajar
+
+Menyediakan dukungan pelanggan (support)
+
+Menampilkan iklan yang relevan (jika menggunakan layanan iklan – AdMob)
+
+3. Iklan dan Layanan Pihak Ketiga
+
+Aplikasi ini dapat menampilkan iklan melalui layanan seperti Google AdMob.
+Penyedia layanan pihak ketiga dapat mengumpulkan informasi untuk personalisasi iklan sesuai kebijakan mereka.
+
+Kami tidak mengontrol data yang dikumpulkan oleh pihak ketiga. Untuk informasi lebih lanjut, silakan baca Kebijakan Privasi Google:
+https://policies.google.com/privacy
+
+
+4. Keamanan Data
+
+Kami melakukan tindakan teknis dan organisasi untuk menjaga data Anda tetap aman.
+Namun, tidak ada metode transmisi data melalui internet yang 100% aman. Pengguna menggunakan aplikasi dengan risiko sendiri.
+
+5. Penyimpanan & Penghapusan Data
+
+Kami menyimpan data selama akun masih aktif.
+Pengguna berhak:
+
+Meminta penghapusan data akun
+
+Menghapus data progres belajar dari aplikasi
+
+6. Hak Pengguna
+
+Pengguna berhak untuk:
+
+Mengakses data pribadi mereka
+
+Memperbarui atau memperbaiki data
+
+Menolak penggunaan data tertentu
+
+Menghapus akun dan data
+
+7. Privasi Anak-anak
+
+Aplikasi ini tidak ditujukan untuk anak di bawah 13 tahun tanpa pengawasan orang tua.
+Kami tidak secara sengaja mengumpulkan data pribadi anak-anak.
+
+8. Perubahan Kebijakan Privasi
+
+Kami dapat memperbarui kebijakan ini dari waktu ke waktu.
+Setiap perubahan akan diumumkan melalui aplikasi atau halaman publik resmi.
+
+Persetujuan
+
+Dengan menggunakan aplikasi VocaPlay, Anda menyetujui Kebijakan Privasi ini.
